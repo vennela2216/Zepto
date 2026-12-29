@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zepto Website</title>
+
+    <link rel="stylesheet" href="./zepto.css">
+    <link rel="stylesheet" href="./zepto.js">
+</head>
+
+<body>
+
+<header class="main-header" id="one">
+
+    <div class="logo">
+        <img id="logo" src="data:image/png;base64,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" alt="Zepto Logo">
+        <!--<h1 id="ZeptoLogo">mgk</h1>-->
+    </div>
+
+    <div class="delivery">
+        <h3>Delivery in 10 minutes</h3>
+        <p>Select your location ▼</p>
+    </div>
+
+    <div class="search-box">
+        <span>🔍</span>
+        <input type="text" placeholder="Search for products, brands and more">
+    </div>
+
+    <a href="zeptologin.html" class="login">Login</a>
+
+    <button class="cart">🛒 My Cart</button>
+
+
+
+</header>
+
+<!-- Navigation Bar -->
+
+<nav class="category-nav">
+
+    <a href="all.html" class="active">All</a>
+    <a class="xyz" href="Fruits_and_Vegetables.html">Fruits & Vegetables</a>
+    <a href="Dairy&Breakfast.html">Dairy & Breakfast</a>
+    <a href="meat&seafood.html">Meat & Seafood</a>
+    <a href="snacks&munches.html">Snacks & Munchies</a>
+
+</nav>
+
+<img id="banner" src="https://cdn.zeptonow.com/production/tr:w-1280,ar-2400-456,pr-true,f-auto,q-40,dpr-2/inventory/banner/9827d071-23e7-49ba-8007-40d8b9122a29.png">
+
+
+<section class="categories">
+
+    <h2>Shop by Category</h2>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            <a href="Fruits_and_Vegetables.html">  <img class="photo" src="https://cdn-icons-png.flaticon.com/512/3194/3194766.png" alt="Fruits"></a>
+            <p>Fruits & Vegetables</p>
+        </div>
+
+        <div class="category-card">
+            <a href="Dairy&Breakfast.html">
+                <img src="https://cdn-icons-png.flaticon.com/512/3050/3050158.png" alt="Dairy"></a>
+            <p>Dairy & Breakfast</p>
+        </div>
+
+        <div class="category-card">
+            <a href="meat&seafood.html">
+                <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" alt="Meat"></a>
+            <p>Meat & Seafood</p>
+        </div>
+
+        <div class="category-card">
+            <a href="snacks&munches.html">
+                <img src="https://cdn-icons-png.flaticon.com/512/3081/3081840.png" alt="Snacks"></a>
+            <p>Snacks & Munchies</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2405/2405479.png" alt="Beverages">
+            <p>Cold Drinks & Juices</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/3082/3082031.png" alt="Bakery">
+            <p>Bakery & Biscuits</p>
+        </div>
+
+
+
+
+
+    </div>
+
+</section>
+
+<footer class="zepto-footer">
+
+    <!-- LEFT SECTION -->
+    <div class="footer-left">
+
+        <img class="zepto-logo"
+             src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/18.2.2/images/logo.svg"
+             alt="Zepto Logo">
+
+
+        <div class="social-icons">
+
+            <a href="https://www.instagram.com/zeptonow/" target="_blank">
+                <img src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/18.2.2/images/social-media/instagram.svg"
+                     alt="Instagram">
+            </a>
+
+            <a href="https://x.com/ZeptoNow" target="_blank">
+                <img src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/18.2.2/images/social-media/twitter.svg"
+                     alt="Twitter">
+            </a>
+
+            <a href="https://www.facebook.com/Zeptonow/" target="_blank">
+                <img src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/18.2.2/images/social-media/facebook.svg"
+                     alt="Facebook">
+            </a>
+
+            <a href="https://www.linkedin.com/company/zeptonow/" target="_blank">
+                <img src="https://cdn.zeptonow.com/web-static-assets-prod/artifacts/18.2.2/images/social-media/linkedin.svg"
+                     alt="LinkedIn">
+            </a>
+
+        </div>
+
+        <p>© Zepto Marketplace Private Limited</p>
+
+        <p>FSSAI Lic No: 11224999000872</p>
+
+    </div>
+
+
+    <!-- CENTRE SECTION -->
+    <div class="footer-center">
+
+        <div class="footer-column">
+            <h3>Company</h3>
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Policy</h3>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Responsible Disclosure</a>
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT SECTION -->
+    <div class="footer-right">
+
+        <h3>Download Zepto App</h3>
+
+        <a href="https://play.google.com/store/apps/details?id=com.zeptoconsumerapp"
+           target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                 alt="Get it on Google Play">
+        </a>
+
+        <a href="https://apps.apple.com/in/app/zepto-grocery-delivery-app/id1575323645"
+           target="_blank">
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                 alt="Download on the App Store">
+        </a>
+
+    </div>
+
+</footer>
+
+<script src="zepto.js"></script><!--js-->
+</body>
+</html>
